@@ -9,8 +9,8 @@ import localFont from 'next/font/local';
 import { Analytics } from '@/components/analytics';
 import { siteConfig } from '@/configs/site';
 import { env } from '@/env.mjs';
-import { SpeedInsights } from '@vercel/speed-insights/next';
-import { GoogleAnalytics } from '@next/third-parties/google';
+// import { SpeedInsights } from '@vercel/speed-insights/next';
+// import { GoogleAnalytics } from '@next/third-parties/google';
 import Script from 'next/script';
 
 export const runtime = 'edge';
@@ -93,7 +93,6 @@ export default function RootLayout({
           {children}
           <TailwindIndicator />
           <Analytics />
-          <SpeedInsights />
           {/* </TrpcProvider> */}
           {env.NEXT_PUBLIC_GOOGLE_ANALYTICS_ID && (
             <>
